@@ -1,8 +1,8 @@
 {
   "username": "Ihthos",
   "source": "https://github.com/users/Ihthos/contributions",
-  "fetched_at": "2026-12-12",
-  "snapshot_at": "2026-12-12T19:48:01Z",
+  "fetched_at": "2026-12-13",
+  "snapshot_at": "2026-12-13T08:37:58Z",
   "total": 424,
   "active_days": 56,
   "current_streak": 0,
@@ -23,41 +23,6 @@
     "2026-12": 0
   },
   "days": [
-    {
-      "date": "2025-12-07",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-08",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-09",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-10",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-11",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-12",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-13",
-      "count": 0,
-      "level": 0
-    },
     {
       "date": "2025-12-14",
       "count": 0,
@@ -1875,6 +1840,11 @@
     },
     {
       "date": "2026-12-12",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-12-13",
       "count": 0,
       "level": 0
     }
